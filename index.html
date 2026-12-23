@@ -1,0 +1,46 @@
+ <!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>РешайКа</title>
+<style>
+body{font-family:Arial;background:#f0f2ff;color:#202040;padding:20px;max-width:500px;margin:auto}
+h1{color:#5546e8}
+section{background:white;padding:22px;border-radius:20px;margin:20px 0}
+button,label{display:block;background:#5546e8;color:white;border:0;border-radius:12px;padding:15px;text-align:center;width:100%;box-sizing:border-box;font-size:16px;margin-top:12px}
+img{max-width:100%;border-radius:12px}
+.price{font-size:30px;font-weight:bold;color:#5546e8}
+</style>
+</head>
+<body>
+<h1>📚 РешайКа</h1>
+<p>Твой умный помощник в учёбе</p>
+<section>
+<h2>Разобрать задание</h2>
+<p>Загрузи фотографию задания.</p>
+<label for="photo">📷 Выбрать фото</label>
+<input id="photo" type="file" accept="image/*" hidden>
+<img id="preview">
+<button onclick="alert('ИИ пока не подключён')">Разобрать задание</button>
+<p>План: 3 бесплатных разбора в день</p>
+</section>
+<section>
+<h2>⭐ РешайКа Premium</h2>
+<p>Планируемая стартовая скидка 40%</p>
+<del>500 ₽</del>
+<p class="price">299 ₽ / месяц</p>
+<p>• Безлимитные разборы</p>
+<p>• Без рекламы</p>
+<p>• Подробные объяснения</p>
+<button onclick="alert('Подписка пока недоступна')">Оформить подписку</button>
+</section>
+<script>
+document.getElementById('photo').onchange=function(){
+if(this.files[0]){
+document.getElementById('preview').src=URL.createObjectURL(this.files[0]);
+}
+};
+</script>
+</body>
+</html>
